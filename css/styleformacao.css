@@ -1,0 +1,19 @@
+img{
+    width: 200px;
+    padding: 10px 20px;
+}
+
+#conteudos{
+    display: flex;
+    align-items: center;
+    margin-top: 75px;
+    justify-content: space-between;
+
+}
+
+#descricao{
+    background-color: #1643A0;
+    width: 275px;
+    padding: 10px 20px;
+    text-align: justify;
+}

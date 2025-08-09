@@ -1,0 +1,15 @@
+#conteudos{
+    padding: 100px;
+    margin-top: 75px ;
+}
+
+#contato{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    width: auto;
+}
+
+li{
+    margin: 0px 20px;
+}

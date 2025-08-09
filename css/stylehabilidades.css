@@ -1,0 +1,32 @@
+img{
+    width: 300px;
+    padding: 10px 20px;
+    margin: 50px;
+
+}
+
+#imagem{
+    text-align: center;
+}
+
+#conteudos{
+    display: flex;
+    flex-direction: row;
+    
+}
+
+.skills{
+    width: 200px;
+    height: 250px;
+    background-color: #4D5B7B;
+    padding: 10px 25px;
+    margin-top: 300px;
+    border-radius: 5%;
+}
+
+ul{
+    margin: 0; 
+    padding: 0;
+    list-style-type: none;
+}
+
